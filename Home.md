@@ -15,6 +15,10 @@ This document outlines the test plan for the XYZ application, which is a web-bas
 Scope:
 
 The testing will cover all features and functionality of the XYZ application, including user authentication, data entry, and reporting.
+
+
+
+https://sqa.stackexchange.com/questions/45210/how-to-use-selenium-to-select-an-option-from-a-react-js-drop-down-with-div-tag-c
 The testing will be performed on the latest version of the application, using the latest version of all required browsers (Chrome, Firefox, Edge, Safari)
 The testing will be conducted on both Windows and Mac operating systems.
 Test Strategy:
